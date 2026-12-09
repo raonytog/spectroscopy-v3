@@ -1,0 +1,13 @@
+# Ignora arquivos pesados de estado e checkpoints em cache,
+# mantendo os caches leves de resultados (box*.pkl e metadados.pkl, < 2 MB ao todo)
+# para evitar reexecutar as buscas demoradas do Box 1 e Box 5 em outra máquina.
+/cache/*
+!/cache/box1_*.pkl
+!/cache/box4_*.pkl
+!/cache/box5_*.pkl
+!/cache/metadados.pkl
+
+/videos
+.ipynb_checkpoints/
+__pycache__/
+*.tmp
