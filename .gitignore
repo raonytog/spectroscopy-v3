@@ -5,6 +5,7 @@
 !/cache/box1_*.pkl
 !/cache/box4_*.pkl
 !/cache/box5_*.pkl
+!/cache/box6_*.pkl
 !/cache/metadados.pkl
 
 /videos
