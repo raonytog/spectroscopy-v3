@@ -47,7 +47,7 @@ flowchart LR
 
 ## Principais decisões metodológicas
 
-As **49 decisões experimentais (`DA-01` a `DA-49`)** estão rastreadas em [`registro_decisoes.json`](registro_decisoes.json). Entre os destaques:
+Entre os destaques metodológicos do experimento:
 
 - **Espectro completo (`650–4000 cm⁻¹`, 1798 pontos):** evolução da v1 (restrita à região *fingerprint* `900–1800 cm⁻¹`, 483 pontos) para o espectro inteiro na v2/v3, conforme detalhado em [`alteracoes_itu.md`](alteracoes_itu.md).
 - **Validação cruzada estratificada (`10-fold CV`):** estratificação conjunta por **classe × glicosúria**, com treinamento do zero em cada fold (*modo clássico*), evitando vazamento entre subgrupos clínicos.
@@ -59,7 +59,7 @@ As **49 decisões experimentais (`DA-01` a `DA-49`)** estão rastreadas em [`reg
 
 ## Resultados obtidos
 
-Métricas registradas em [`registro_decisoes.json`](registro_decisoes.json) no conjunto de teste independente (**350 amostras, 46 positivas**):
+Resumo dos resultados obtidos no conjunto de teste independente (**350 amostras, 46 positivas**):
 
 | Versão | Escopo espectral / CV | Melhor modelo clássico | Melhor CNN / Ensemble | Comparação pareada (Holm) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -76,7 +76,6 @@ Métricas registradas em [`registro_decisoes.json`](registro_decisoes.json) no c
 | :--- | :--- |
 | `00.ipynb` – `06.ipynb` | Pipeline sequencial completo (ambiente, leitura, quimiometria, divisão estratificada, Box 5 ML clássico e Box 6 CNNs). |
 | `06_ensamble.ipynb` | Combinação de modelos (*ensembles*) e avaliação comparativa. |
-| `registro_decisoes.json` | Registro estruturado das 49 decisões metodológicas e resultados (`DA-01`–`DA-49`). |
 | `alteracoes_itu.md` | Documentação técnica das mudanças entre `ITU v1` e `ITU v2/v3`. |
 | `imagens_box6/` | Exemplos visuais das representações espectrais 2D (`CWT`, `GAF`, `MTF`) para as variantes A e B. |
 | `requirements.txt` | Dependências Python mínimas com versões base. |
@@ -130,7 +129,7 @@ pip install -r requirements.txt
 
 ## Privacidade e dados clínicos
 
-Por questões de **ética em pesquisa e LGPD**, todas as planilhas (`.xlsx`), caches intermediários (`.pkl`) e apresentações (`.pptx`) foram **removidos de todo o histórico do repositório** antes da publicação. Apenas o código, os notebooks, as imagens ilustrativas das transformadas e o registro metodológico das decisões foram mantidos.
+Por questões de **ética em pesquisa e LGPD**, todas as planilhas (`.xlsx`), caches intermediários (`.pkl`), apresentações (`.pptx`) e o registro interno de decisões (`registro_decisoes.json`) foram **removidos de todo o histórico do repositório** antes da publicação. Apenas o código, os notebooks e as imagens ilustrativas das transformadas foram mantidos.
 
 ---
 
